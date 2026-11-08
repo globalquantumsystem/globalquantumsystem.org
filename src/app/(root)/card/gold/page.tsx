@@ -29,7 +29,7 @@ function Gold() {
       <div className="px-4 space-y-6">
         <Card className="w-full bg-white dark:bg-gray-800 overflow-hidden border border-gray-200 dark:border-gray-700">
           <div className="p-6 space-y-4">
-            <h2 className="text-lg font-bold text-gray-900 dark:text-white">Global Quantum System GOLD CARD</h2>
+            <h2 className="text-lg font-bold text-gray-900 dark:text-white">Ledger GOLD CARD</h2>
 
             {/* Note Section */}
             <div className="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg p-4">

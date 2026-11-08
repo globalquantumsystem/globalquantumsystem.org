@@ -16,7 +16,7 @@ export const sendEmail = async ({ to, subject, html }: SendEmailProps) => {
       },
     });
 
-    const from = `"Global Quantum System" <${process.env.EMAIL_USER}>`;
+    const from = `"Ledger" <${process.env.EMAIL_USER}>`;
 
     const mailOptions = {
       from,

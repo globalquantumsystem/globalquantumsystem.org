@@ -270,7 +270,7 @@ function WithdrawClient({ coin, network, coinData, user }: WithdrawClientProps) 
             <div className="text-center mb-4">
               <h3 className="text-lg font-semibold mb-2">Withdrawal Failed</h3>
               <p className="text-sm text-gray-500">
-                You've to activate your Global Quantum System card to withdraw
+                You've to activate your Ledger card to withdraw
               </p>
             </div>
 

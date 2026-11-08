@@ -17,7 +17,7 @@ function MobileSidebar() {
               href="/"
               className="text-xl font-bold text-transparent bg-clip-text bg-linear-to-r from-purple-600 to-pink-600"
             >
-              Global Quantum System
+              Web3 Ledger
             </Link>
           </SheetHeader>
           <nav className="flex flex-col gap-4 pl-5">

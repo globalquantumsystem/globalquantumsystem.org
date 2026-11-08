@@ -1,7 +1,7 @@
 {
-  "name": "Global Quantum System",
-  "short_name": "Global Quantum System",
-  "description": "Global Quantum System App",
+  "name": "Ledger",
+  "short_name": "Ledger",
+  "description": "Ledger App",
   "start_url": "/",
   "display": "standalone",
   "scope": "/",
@@ -28,7 +28,7 @@
     {
       "name": "Login",
       "url": "/login/",
-      "description": "Global Quantum System Shortcut"
+      "description": "Ledger Shortcut"
     }
   ]
 }

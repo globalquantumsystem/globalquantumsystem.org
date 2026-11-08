@@ -57,14 +57,14 @@ function CardPage() {
               href="/card/silver"
               className="w-full text-center py-2 bg-gray-400 dark:bg-[#1b2533] text-sm font-semibold border-0 rounded-xl transition-all duration-300 hover:scale-[1.02] text-blck dark:text-white"
             >
-              Global Quantum System SILVER
+              Ledger SILVER
             </Link>
 
             <Link
               href="/card/gold"
               className="w-full text-center py-2 bg-gray-400 dark:bg-[#1b2533] text-sm font-semibold border-0 rounded-xl transition-all duration-300 hover:scale-[1.02] text-blck dark:text-white"
             >
-              Global Quantum System GOLD
+              Ledger GOLD
             </Link>
           </div>
         </Card>

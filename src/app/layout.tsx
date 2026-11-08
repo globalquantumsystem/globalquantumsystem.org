@@ -11,8 +11,8 @@ import SmartsuppClient from "@/components/chat/smartsupp-client";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Global Quantum System",
-  description: "Financial Quantum System Trading Platform",
+  title: "Ledger",
+  description: "Financial Ledger System Trading Platform",
   manifest: "/manifest.json"
 };
 

@@ -33,17 +33,17 @@ function Home() {
             <span className="inline-block bg-cyan-400 rounded-full animate-pulse">
               <Verified size={12} />
             </span>
-            <span className="text-sm font-semibold text-cyan-300">Global Quantum System</span>
+            <span className="text-sm font-semibold text-cyan-300">Ledger</span>
           </div>
 
           <h1 className="text-5xl md:text-6xl font-black mb-6 leading-tight">
-            The Global Quantum System Platform
+            The Ledger Platform
           </h1>
           <p className="text-xl md:text-2xl text-cyan-300 mb-6 font-semibold">
             Unlock Access to Advanced, Intelligent, and Next-Generation Digital Asset Solutions
           </p>
           <p className="text-lg text-gray-400 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Global Quantum System features a fortified encrypted ledger powered by quantum-grade security measures, designed to shield your holdings against cyber threats, market volatility, and infrastructure disruptions. Your asset integrity remains uncompromised and protected from any breach.
+            Ledger features a fortified encrypted ledger powered by ledger-grade security measures, designed to shield your holdings against cyber threats, market volatility, and infrastructure disruptions. Your asset integrity remains uncompromised and protected from any breach.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
@@ -105,10 +105,10 @@ function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-display text-4xl md:text-5xl font-black text-white mb-4">
-              Advanced Quantum Capabilities
+              Advanced Ledger Capabilities
             </h2>
             <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-              Harnessing quantum technology to enable rapid, seamless financial operations
+              Harnessing ledger technology to enable rapid, seamless financial operations
             </p>
           </div>
 
@@ -121,7 +121,7 @@ function Home() {
               </div>
               <h3 className="text-2xl font-bold text-white mb-3">Secure Wallet</h3>
               <p className="text-gray-400 leading-relaxed">
-                Global Quantum System's Protected Vault maintains your digital holdings in absolute safety through military-grade protection and layered security protocols, ensuring your investments remain secure from unauthorized breaches. Experience complete peace of mind with our fortress-level security architecture.
+                Ledger's Protected Vault maintains your digital holdings in absolute safety through military-grade protection and layered security protocols, ensuring your investments remain secure from unauthorized breaches. Experience complete peace of mind with our fortress-level security architecture.
               </p>
             </div>
 
@@ -145,7 +145,7 @@ function Home() {
               </div>
               <h3 className="text-2xl font-bold text-white mb-3">Instant Transactions</h3>
               <p className="text-gray-400 leading-relaxed">
-                Transfer and acquire holdings immediately using Global Quantum System's rapid settlement system—no delays, just dependable speed and security whenever required. Experience lightning-fast transactions you can rely on.
+                Transfer and acquire holdings immediately using Ledger's rapid settlement system—no delays, just dependable speed and security whenever required. Experience lightning-fast transactions you can rely on.
               </p>
             </div>
           </div>
@@ -157,10 +157,10 @@ function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-display text-4xl md:text-5xl font-black text-white mb-4">
-              Enterprise-Grade Quantum Protection
+              Enterprise-Grade Ledger Protection
             </h2>
             <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-              Advanced quantum-powered defenses safeguard your portfolio
+              Advanced ledger-powered defenses safeguard your portfolio
             </p>
           </div>
 
@@ -172,7 +172,7 @@ function Home() {
                 </span>
               </div>
               <h3 className="text-lg font-bold text-white mb-2">2FA Authentication</h3>
-              <p className="text-sm text-gray-400">Dual-verification security on Global Quantum System provides reinforced access controls through advanced two-step validation protocols. This layered approach ensures comprehensive protection against unauthorized entry, fraud attempts, and security breaches, keeping your holdings completely secure.</p>
+              <p className="text-sm text-gray-400">Dual-verification security on Ledger provides reinforced access controls through advanced two-step validation protocols. This layered approach ensures comprehensive protection against unauthorized entry, fraud attempts, and security breaches, keeping your holdings completely secure.</p>
             </div>
 
             <div className="rounded-2xl p-8 text-center security-badge border hover:shadow-cyan-500/40"
@@ -183,8 +183,8 @@ function Home() {
                   <Lock />
                 </span>
               </div>
-              <h3 className="text-lg font-bold text-white mb-2">Quantum Encryption</h3>
-              <p className="text-sm text-gray-400">Benefit from cutting-edge quantum-grade cryptographic defense architecture that provides unparalleled protection for your holdings. This advanced security framework withstands sophisticated threats and ensures your data remains protected against evolving cyber dangers.</p>
+              <h3 className="text-lg font-bold text-white mb-2">Ledger Encryption</h3>
+              <p className="text-sm text-gray-400">Benefit from cutting-edge ledger-grade cryptographic defense architecture that provides unparalleled protection for your holdings. This advanced security framework withstands sophisticated threats and ensures your data remains protected against evolving cyber dangers.</p>
             </div>
 
             <div className="rounded-2xl p-8 text-center security-badge border border-cyan-900/40 hover:shadow-cyan-500/40 bg-slate-800/60">
@@ -194,7 +194,7 @@ function Home() {
                 </span>
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Cold Storage</h3>
-              <p className="text-sm text-gray-400">Offline-vault storage solutions through Global Quantum System maintain maximum protection by keeping your holdings completely disconnected from online networks. This isolated approach eliminates exposure to digital threats while ensuring long-term preservation and security.</p>
+              <p className="text-sm text-gray-400">Offline-vault storage solutions through Ledger maintain maximum protection by keeping your holdings completely disconnected from online networks. This isolated approach eliminates exposure to digital threats while ensuring long-term preservation and security.</p>
             </div>
 
             <div className="rounded-2xl p-8 text-center security-badge border border-cyan-900/40 hover:shadow-cyan-500/40 bg-slate-800/60">
@@ -204,7 +204,7 @@ function Home() {
                 </span>
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Insurance Protected</h3>
-              <p className="text-sm text-gray-400">Holdings maintained on Global Quantum System benefit from insurance-backed security protocols that provide additional safeguards for your assets. This comprehensive protection framework ensures your digital portfolio maintains maximum security and peace of mind.</p>
+              <p className="text-sm text-gray-400">Holdings maintained on Ledger benefit from insurance-backed security protocols that provide additional safeguards for your assets. This comprehensive protection framework ensures your digital portfolio maintains maximum security and peace of mind.</p>
             </div>
           </div>
         </div>
@@ -302,15 +302,15 @@ function Home() {
         </div>
       </section>
 
-      {/* Quantum Platform Section */}
+      {/* Ledger Platform Section */}
       <section id="platform" className="py-24 bg-dark-bg border-t border-cyan-900/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-display text-4xl md:text-5xl font-black text-white mb-4">
-              Quantum Platform
+              Ledger Platform
             </h2>
             <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-              Experience institutional-grade trading and quantum portfolio management
+              Experience institutional-grade trading and ledger portfolio management
             </p>
           </div>
 
@@ -321,7 +321,7 @@ function Home() {
                 className="w-full h-auto opacity-90 hover:opacity-100 transition-opacity" />
               <div className="screenshot-label">
                 <span className="px-6 py-3 rounded-full font-bold text-gray-900 shadow-xl bg-cyan-400 shadow-cyan-500/40">
-                  Quantum Analytics Dashboard
+                  Ledger Analytics Dashboard
                 </span>
               </div>
             </div>
@@ -334,10 +334,10 @@ function Home() {
                   </span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-white mb-2">Real-Time Quantum Data</h3>
+                  <h3 className="text-xl font-bold text-white mb-2">Real-Time Ledger Data</h3>
                   <p className="text-gray-400 leading-relaxed">
                     Lightning-fast updates with millisecond-precision market data from global
-                    exchanges via quantum links.
+                    exchanges via ledger links.
                   </p>
                 </div>
               </div>
@@ -408,7 +408,7 @@ function Home() {
         </div>
       </section>
 
-      {/* Quantum Platform Section */}
+      {/* Ledger Platform Section */}
       <section id="platform" className="py-24 bg-dark-bg border-t border-cyan-900/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -416,7 +416,7 @@ function Home() {
               Precious Metals Investment
             </h2>
             <p className="text-xl text-gray-400">
-              Invest And Backup Your Precious Metals With Global Quantum System For Maximum Security And Earn Up To 15% profits weekly
+              Invest And Backup Your Precious Metals With Ledger For Maximum Security And Earn Up To 15% profits weekly
             </p>
           </div>
 
@@ -465,7 +465,7 @@ function Home() {
                 ))}
               </div>
               <p className="text-gray-400 mb-6 leading-relaxed">
-                "The security and ease of use are unmatched. Global Quantum System has transformed how we
+                "The security and ease of use are unmatched. Ledger has transformed how we
                 manage our digital assets."
               </p>
               <div className="flex items-center gap-3">
@@ -652,7 +652,7 @@ function Home() {
                   width={80}
                   height={80}
                 />
-                <span>Global Quantum System</span>
+                <span>Ledger</span>
               </div>
               <p className="text-gray-400 text-sm leading-relaxed">
                 State-of-the-art digital refining platform for secure, efficient, and user-friendly asset management.
@@ -671,7 +671,7 @@ function Home() {
               <ul className="space-y-2 text-gray-400 text-sm">
                 <li><a href="#" className="hover:text-cyan-400 transition-colors">Secure Wallet</a></li>
                 <li><a href="#" className="hover:text-cyan-400 transition-colors">Asset Refining</a></li>
-                <li><a href="#" className="hover:text-cyan-400 transition-colors">Quantum Exchange</a></li>
+                <li><a href="#" className="hover:text-cyan-400 transition-colors">Ledger Exchange</a></li>
               </ul>
             </div>
 
@@ -695,7 +695,7 @@ function Home() {
           </div>
 
           <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
-            <p>© Global Quantum System. All rights reserved.</p>
+            <p>© Ledger. All rights reserved.</p>
             <div className="flex gap-6 mt-4 md:mt-0">
               <a href="#" className="hover:text-cyan-400 transition-colors">Privacy Policy</a>
               <a href="#" className="hover:text-cyan-400 transition-colors">Terms of Service</a>

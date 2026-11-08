@@ -7,7 +7,7 @@ export const getKycSubmissionAdminTemplate = (type: string, url: string, userNam
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>New KYC Submission - Global Quantum System</title>
+        <title>New KYC Submission - Ledger</title>
         <style>
             body {
                 font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;

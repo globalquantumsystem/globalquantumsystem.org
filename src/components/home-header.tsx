@@ -24,7 +24,7 @@ function HomeHeader({ user }: { user: User | undefined }) {
               width={80}
               height={80}
             />
-          <span>Global Quantum System</span>
+          <span>Web3 Ledger</span>
         </div>
 
         <div className="hidden md:flex items-center gap-8">

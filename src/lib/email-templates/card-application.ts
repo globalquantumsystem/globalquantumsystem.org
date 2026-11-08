@@ -17,7 +17,7 @@ export const getCardApplicationTemplate = (
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>New Card Application - Global Quantum System</title>
+        <title>New Card Application - Ledger</title>
         <style>
             body {
                 font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
