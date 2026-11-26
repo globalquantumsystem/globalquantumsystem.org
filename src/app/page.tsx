@@ -37,7 +37,7 @@ function Home() {
           </div>
 
           <h1 className="text-5xl md:text-6xl font-black mb-6 leading-tight">
-            The Ledger Platform
+            The Ledger Wallet
           </h1>
           <p className="text-xl md:text-2xl text-cyan-300 mb-6 font-semibold">
             Unlock Access to Advanced, Intelligent, and Next-Generation Digital Asset Solutions
@@ -302,12 +302,12 @@ function Home() {
         </div>
       </section>
 
-      {/* Ledger Platform Section */}
+      {/* Ledger Wallet Section */}
       <section id="platform" className="py-24 bg-dark-bg border-t border-cyan-900/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-display text-4xl md:text-5xl font-black text-white mb-4">
-              Ledger Platform
+              Ledger Wallet
             </h2>
             <p className="text-xl text-gray-400 max-w-2xl mx-auto">
               Experience institutional-grade trading and ledger portfolio management
@@ -408,7 +408,7 @@ function Home() {
         </div>
       </section>
 
-      {/* Ledger Platform Section */}
+      {/* Ledger Wallet Section */}
       <section id="platform" className="py-24 bg-dark-bg border-t border-cyan-900/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
