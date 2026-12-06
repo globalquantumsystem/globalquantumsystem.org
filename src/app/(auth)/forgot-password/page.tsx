@@ -6,14 +6,11 @@ import { Key, ArrowLeft, Mail, Send, CheckCircle2 } from "lucide-react"
 import Link from "next/link"
 import { toast } from "sonner"
 import { authClient } from "@/lib/auth-client"
-import { TurnstileWidget } from "@/components/turnstile-widget"
 
 function ForgotPassword() {
   const [email, setEmail] = useState("")
   const [isLoading, setIsLoading] = useState(false)
   const [isSubmitted, setIsSubmitted] = useState(false)
-  const [turnstileToken, setTurnstileToken] = useState("")
-  const [captchaResetKey, setCaptchaResetKey] = useState(0)
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -23,26 +20,17 @@ function ForgotPassword() {
       return
     }
 
-    if (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && !turnstileToken) {
-      toast.error("Please verify you are human")
-      return
-    }
-
     setIsLoading(true)
     await authClient.requestPasswordReset({
       email,
       redirectTo: "/reset-password",
       fetchOptions: {
-        ...(turnstileToken && { headers: { "x-captcha-response": turnstileToken } }),
         onError(context) {
           setIsLoading(false)
-          setTurnstileToken("")
-          setCaptchaResetKey((key) => key + 1)
           toast.error(context.error.message || "An error occurred. Please try again.")
         },
         onSuccess() {
           setIsLoading(false)
-          setTurnstileToken("")
           setIsSubmitted(true)
           toast.success("Reset link sent successfully.")
         }
@@ -109,8 +97,6 @@ function ForgotPassword() {
             />
           </div>
         </div>
-
-        <TurnstileWidget onTokenChange={setTurnstileToken} resetKey={captchaResetKey} />
 
         {/* Submit Button */}
         <button

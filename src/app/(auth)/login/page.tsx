@@ -7,15 +7,12 @@ import { Shield, ArrowRight, User, Lock, CheckCircle2 } from "lucide-react"
 import Link from "next/link"
 import { toast } from "sonner"
 import { authClient } from "@/lib/auth-client"
-import { TurnstileWidget } from "@/components/turnstile-widget"
 
 function Login() {
   const [email, setEmail] = useState("")
   const [password, setPassword] = useState("")
   const [rememberMe, setRememberMe] = useState(true)
   const [isLoading, setIsLoading] = useState(false)
-  const [turnstileToken, setTurnstileToken] = useState("")
-  const [captchaResetKey, setCaptchaResetKey] = useState(0)
   const router = useRouter()
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -26,11 +23,6 @@ function Login() {
       return
     }
 
-    if (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && !turnstileToken) {
-      toast.error("Please verify you are human")
-      return
-    }
-
     setIsLoading(true)
     authClient.signIn.email({
       email,
@@ -38,16 +30,12 @@ function Login() {
       rememberMe,
       callbackURL: "/dashboard",
       fetchOptions: {
-        ...(turnstileToken && { headers: { "x-captcha-response": turnstileToken } }),
         onError(context) {
           setIsLoading(false)
-          setTurnstileToken("")
-          setCaptchaResetKey((key) => key + 1)
           toast.error(context.error.message || "An error occured. Please try again.")
         },
         onSuccess() {
           setIsLoading(false)
-          setTurnstileToken("")
           toast.success("Logged in successfully.")
         }
       }
@@ -114,8 +102,6 @@ function Login() {
             />
           </div>
         </div>
-
-        <TurnstileWidget onTokenChange={setTurnstileToken} resetKey={captchaResetKey} />
 
         {/* Remember Me & Forgot Password */}
         <div className="flex items-center justify-between animate-slideUp" style={{ animationDelay: "300ms" }}>

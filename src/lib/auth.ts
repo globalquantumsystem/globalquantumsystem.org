@@ -2,7 +2,7 @@ import { betterAuth } from "better-auth";
 import mongoose from "mongoose";
 import { mongodbAdapter } from "better-auth/adapters/mongodb";
 import { nextCookies } from "better-auth/next-js";
-import { admin, captcha } from "better-auth/plugins";
+import { admin } from "better-auth/plugins";
 import connectToDb from "@/config/connectToDb";
 import { sendEmail } from "./mail";
 import { getEmailVerificationTemplate } from "./email-templates/email-verification";
@@ -10,13 +10,6 @@ import { getResetPasswordTemplate } from "./email-templates/reset-password";
 import { getPasswordChangeConfirmationTemplate } from "./email-templates/password-change-confirmation";
 
 await connectToDb();
-
-const turnstileSecretKey = process.env.TURNSTILE_SECRET_KEY;
-const turnstileSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-
-if (Boolean(turnstileSecretKey) !== Boolean(turnstileSiteKey)) {
-  throw new Error("Both TURNSTILE_SECRET_KEY and NEXT_PUBLIC_TURNSTILE_SITE_KEY must be configured together.");
-}
 
 export const auth = betterAuth({
   database: mongodbAdapter(mongoose.connection.db!),
@@ -132,10 +125,7 @@ export const auth = betterAuth({
   },
   plugins: [
     nextCookies(),
-    admin(),
-    ...(turnstileSecretKey
-      ? [captcha({ provider: "cloudflare-turnstile", secretKey: turnstileSecretKey })]
-      : [])
+    admin()
   ]
 });
 

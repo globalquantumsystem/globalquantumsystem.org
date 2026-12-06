@@ -6,7 +6,6 @@ import { Lock, Mail, Plus, ShieldCheck, User, UserPlus, Users } from "lucide-rea
 import Link from "next/link"
 import { authClient } from "@/lib/auth-client"
 import { toast } from "sonner"
-import { TurnstileWidget } from "@/components/turnstile-widget"
 
 function Register() {
   const [formData, setFormData] = useState({
@@ -17,8 +16,6 @@ function Register() {
   })
   const [error, setError] = useState("")
   const [isLoading, setIsLoading] = useState(false)
-  const [turnstileToken, setTurnstileToken] = useState("")
-  const [captchaResetKey, setCaptchaResetKey] = useState(0)
   const router = useRouter()
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -65,11 +62,6 @@ function Register() {
       return toast.error(error)
     }
 
-    if (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && !turnstileToken) {
-      toast.error("Please verify you are human")
-      return
-    }
-
     setIsLoading(true)
     authClient.signUp.email({
       name: formData.name,
@@ -83,16 +75,12 @@ function Register() {
       },
       callbackURL: "/dashboard",
       fetchOptions: {
-        ...(turnstileToken && { headers: { "x-captcha-response": turnstileToken } }),
         onError(context) {
           setIsLoading(false)
-          setTurnstileToken("")
-          setCaptchaResetKey((key) => key + 1)
           toast.error(context.error.message || "An error occured. Please try again.")
         },
         async onSuccess() {
           setIsLoading(false)
-          setTurnstileToken("")
           toast.success("Account created successfully.")
           router.push("/login")
         }
@@ -203,8 +191,6 @@ function Register() {
             />
           </div>
         </div>
-
-        <TurnstileWidget onTokenChange={setTurnstileToken} resetKey={captchaResetKey} />
 
         {/* Create Account Button */}
         <button
